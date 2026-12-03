@@ -1,0 +1,1 @@
+{ "name": "recap", "version": "0.1.0", "description": "Recap sesji w dwóch zdaniach nad polem wpisywania, odświeżany po każdej odpowiedzi", "author": { "name": "Jan Starosta" }, "types": "./types/index.d.ts" }

@@ -1,0 +1,12 @@
+{
+  "name": "claude-recap",
+  "owner": { "name": "Jan Starosta" },
+  "description": "Mod do Claude Code: dwuzdaniowy recap sesji nad polem wpisywania",
+  "plugins": [
+    {
+      "name": "recap",
+      "source": "./plugins/recap",
+      "description": "Recap sesji w dwóch zdaniach nad polem wpisywania, odświeżany po każdej odpowiedzi"
+    }
+  ]
+}
