@@ -80,10 +80,12 @@ export const register: Register = on => {
 
     const { Box, Text } = $.ui.resolve(e)
     const odswiezam = await read($, trwa)
+    // W VS Code recap na pełną szerokość pola; terminal bez zmian.
+    const szerokosc = e.surface === 'vscode' ? '100%' : e.props.bodyColumns
 
     return (
       <Box flexDirection="column">
-        <Box width={e.props.bodyColumns}>
+        <Box width={szerokosc}>
           <Text dimColor wrap="wrap">
             <Text color="magenta">recap{odswiezam ? ' ↻' : ''}</Text> {recap}
           </Text>
